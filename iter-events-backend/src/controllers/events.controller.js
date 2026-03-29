@@ -1,5 +1,5 @@
 // src/controllers/events.controller.js
-const { events, findEvent, formatEvent, newId } = require('../data/store');
+const { events, findEvent, formatEvent, deleteEventData, newId } = require('../data/store');
  
 // GET /api/events?category=&search=&sort=&status=
 function getEvents(req, res) {
@@ -84,8 +84,7 @@ function updateEvent(req, res) {
  
 // DELETE /api/events/:eventId  (protected + ownership)
 function deleteEvent(req, res) {
-  const idx = events.findIndex(e => e.id === req.params.eventId);
-  events.splice(idx, 1);
+  deleteEventData(req.params.eventId);
   res.json({ success: true, message: 'Event removed.' });
 }
  

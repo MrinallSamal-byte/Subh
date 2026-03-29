@@ -68,8 +68,39 @@ function formatEvent(ev) {
     club:        club ? { id: club.id, clubId: club.clubId, name: club.name, emoji: club.emoji } : null,
   };
 }
+
+function removeAllByEventId(collection, eventId) {
+  for (let index = collection.length - 1; index >= 0; index -= 1) {
+    if (collection[index].eventId === eventId) {
+      collection.splice(index, 1);
+    }
+  }
+}
+
+function deleteEventData(eventId) {
+  const eventIndex = events.findIndex(event => event.id === eventId);
+  if (eventIndex === -1) {
+    return false;
+  }
+
+  events.splice(eventIndex, 1);
+  removeAllByEventId(registrations, eventId);
+  removeAllByEventId(bookmarks, eventId);
+  return true;
+}
  
 let _nextId = 100;
 function newId() { return 'gen_' + (++_nextId); }
  
-module.exports = { clubs, events, registrations, bookmarks, findClub, findClubByKey, findEvent, formatEvent, newId };
+module.exports = {
+  clubs,
+  events,
+  registrations,
+  bookmarks,
+  findClub,
+  findClubByKey,
+  findEvent,
+  formatEvent,
+  deleteEventData,
+  newId,
+};

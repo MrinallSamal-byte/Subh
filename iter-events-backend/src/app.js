@@ -30,12 +30,15 @@ app.use((err, req, res, next) => { // eslint-disable-line no-unused-vars
 
 // ─── Start ────────────────────────────────────────────────────────────────────
 function startServer(port = PORT) {
-  return app.listen(port, () => {
-    console.log(`\n🚀  ITER Events API → http://localhost:${port}`);
-    console.log(`    Health  → http://localhost:${port}/health`);
+  const server = app.listen(port, () => {
+    const activePort = server.address()?.port || port;
+    console.log(`\n🚀  ITER Events API → http://localhost:${activePort}`);
+    console.log(`    Health  → http://localhost:${activePort}/health`);
     console.log(`    CORS    → ${process.env.CORS_ORIGIN || '*'}`);
     console.log(`\n    All club logins: <CLUB_ID> / demo123\n`);
   });
+
+  return server;
 }
 
 if (require.main === module) {

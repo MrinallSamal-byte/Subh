@@ -5,3 +5,4 @@
 - 2026-04-28: Logged a couple of edge cases to think about before touching the main flow.
 - 2026-05-05: Reviewed the project's open questions and closed a couple of them mentally.
 - 2026-05-06: Double-checked a few assumptions in the docs and left a note to verify them.
+- 2026-05-08: Short tidy-up of my personal notes for this repo.

@@ -7,3 +7,4 @@
 - 2026-05-06: Double-checked a few assumptions in the docs and left a note to verify them.
 - 2026-05-08: Short tidy-up of my personal notes for this repo.
 - 2026-05-09: Did a quick read-through of the main entry points for context.
+- 2026-05-13: Quick pass over open items; moved the small doc improvements to the top of the list.

@@ -8,3 +8,4 @@
 - 2026-05-08: Short tidy-up of my personal notes for this repo.
 - 2026-05-09: Did a quick read-through of the main entry points for context.
 - 2026-05-13: Quick pass over open items; moved the small doc improvements to the top of the list.
+- 2026-05-19: Small pause to sketch the next tweak on paper; details saved for later.

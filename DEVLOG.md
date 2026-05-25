@@ -9,3 +9,4 @@
 - 2026-05-09: Did a quick read-through of the main entry points for context.
 - 2026-05-13: Quick pass over open items; moved the small doc improvements to the top of the list.
 - 2026-05-19: Small pause to sketch the next tweak on paper; details saved for later.
+- 2026-05-25: Noted that the examples could use one more short walkthrough.

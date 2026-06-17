@@ -12,3 +12,4 @@
 - 2026-05-25: Noted that the examples could use one more short walkthrough.
 - 2026-05-30: Checked recent issues and bookmarked the ones that look quick to handle.
 - 2026-06-05: Spent a moment listing what to verify before the next release.
+- 2026-06-17: Reviewed pending ideas and picked one small one to try next.

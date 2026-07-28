@@ -15,3 +15,4 @@
 - 2026-06-17: Reviewed pending ideas and picked one small one to try next.
 - 2026-12-31: summarised what was tried this year and what to keep.
 - 2026-07-08: Skimmed the project layout after a short break and listed the next small tasks.
+- 2026-07-28: Checked the notes against the current state of the repo.

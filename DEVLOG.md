@@ -16,3 +16,4 @@
 - 2026-12-31: summarised what was tried this year and what to keep.
 - 2026-07-08: Skimmed the project layout after a short break and listed the next small tasks.
 - 2026-07-28: Checked the notes against the current state of the repo.
+- 2026-09-22: Quick skim of the recent work to make sure the notes are still accurate.

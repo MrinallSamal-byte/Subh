@@ -13,3 +13,4 @@
 - 2026-05-30: Checked recent issues and bookmarked the ones that look quick to handle.
 - 2026-06-05: Spent a moment listing what to verify before the next release.
 - 2026-06-17: Reviewed pending ideas and picked one small one to try next.
+- 2026-12-31: summarised what was tried this year and what to keep.
